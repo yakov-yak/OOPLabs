@@ -1,0 +1,10 @@
+.DS_Store
+*.md
+*.pdf
+*.out
+.clang-format
+# .gitignore
+test.cpp
+.DS_Store
+build/
+.vscode/
