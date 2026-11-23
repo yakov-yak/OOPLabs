@@ -1,5 +1,5 @@
-#include "array_ops.h"
-#include "utils.h"
+#include "../include/array_ops.h"
+#include "../include/utils.h"
 #include <cstddef>
 #include <iostream>
 
