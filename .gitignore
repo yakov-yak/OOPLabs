@@ -7,4 +7,5 @@
 test.cpp
 .DS_Store
 build/
+test/
 .vscode/

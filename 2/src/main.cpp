@@ -1,4 +1,6 @@
-#include "polynomial.h" 
+// Семейство B
+// Вариант 12
+#include "../include/polynomial.h" 
 #include <iostream> 
  
 int main() { 
@@ -10,10 +12,15 @@ int main() {
     Polynomial s(a); 
     s.add(b);                        // 1 + 3x + x^2 
     s.print(std::cout); 
-    std::cout << s.evaluate(2.0) << std::endl; // 1 + 6 + 4 = 11 
+    std::cout<<std::endl;
+    std::cout << "Значение при x = 2: "<< s.evaluate(2.0) << std::endl; // 1 + 6 + 4 = 11 
  
     Polynomial m(a); 
     m.mul(b);                        // (1 + 2x)(x + x^2) = x + 3x^2 + 2x^3 
     m.print(std::cout); 
+    std::cout<<std::endl;
+
+    std::cout << "Равны ли c1 и c2: " << (a.is_equal(b) ? "Да." : "Нет.") << std::endl;
+    std::cout << "BYE!!!!!!! https://c.tenor.com/1FfulsrS60oAAAAC/tenor.gif\n";
     return 0; 
 } 
