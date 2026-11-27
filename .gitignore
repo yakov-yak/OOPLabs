@@ -3,7 +3,7 @@
 *.pdf
 *.out
 .clang-format
-# .gitignore
+.gitignore
 test.cpp
 .DS_Store
 build/
