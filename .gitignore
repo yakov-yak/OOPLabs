@@ -1,5 +1,4 @@
 .DS_Store
-*.md
 *.pdf
 *.out
 .clang-format
